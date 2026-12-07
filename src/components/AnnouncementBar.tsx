@@ -20,7 +20,7 @@ export const AnnouncementBar: React.FC = () => {
               className="flex items-center gap-1.5 sm:gap-2 text-white/95 hover:text-[#FFCB0B] transition-colors"
             >
               <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#FFCB0B] fill-[#FFCB0B] shrink-0" />
-              <span className="font-semibold text-xs sm:text-sm tracking-wide">+9244504444</span>
+              <span className="font-semibold text-xs sm:text-sm tracking-wide">9244504444</span>
             </a>
 
             {/* Campus Life - Hidden on very small screens to give marquee breathing room */}

@@ -42,15 +42,20 @@ export const HomeContactSection: React.FC = () => {
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-[#CF0003] shrink-0 mt-0.5" />
                   <div>
-                    <strong className="block text-[#242424]">Admissions Helpdesk:</strong>
-                    <span>{COLLEGE_INFO.phone}</span>
+                    <strong className="block text-[#242424]">Call Us:</strong>
+                    <a href={`tel:${COLLEGE_INFO.phone}`} className="block hover:text-[#CF0003] transition-colors">
+                      {COLLEGE_INFO.phone}
+                    </a>
+                    <a href={`tel:${COLLEGE_INFO.phoneAdmissions}`} className="block hover:text-[#CF0003] transition-colors">
+                      {COLLEGE_INFO.phoneAdmissions}
+                    </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <Mail className="w-5 h-5 text-[#CF0003] shrink-0 mt-0.5" />
                   <div>
-                    <strong className="block text-[#242424]">Official Email:</strong>
+                    <strong className="block text-[#242424]">Mail Us:</strong>
                     <a href={`mailto:${COLLEGE_INFO.email}`} className="text-[#CF0003] hover:underline">
                       {COLLEGE_INFO.email}
                     </a>
@@ -60,7 +65,7 @@ export const HomeContactSection: React.FC = () => {
                 <div className="flex items-start gap-3">
                   <Clock className="w-5 h-5 text-[#CF0003] shrink-0 mt-0.5" />
                   <div>
-                    <strong className="block text-[#242424]">Office Timings:</strong>
+                    <strong className="block text-[#242424]">Opening Hours:</strong>
                     <span>{COLLEGE_INFO.officeHours}</span>
                   </div>
                 </div>

@@ -48,7 +48,7 @@ export const CallToActionSection: React.FC = () => {
             Ooty Main Road, Coimbatore – 641104
           </span>
           <span>•</span>
-          <span>Helpdesk: +91 (0) 4254 262626</span>
+          <span>Helpdesk: {COLLEGE_INFO.phone} / {COLLEGE_INFO.phoneAdmissions}</span>
           <span>•</span>
           <span>{COLLEGE_INFO.email}</span>
         </div>

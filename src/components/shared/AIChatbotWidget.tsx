@@ -35,9 +35,9 @@ For BBA CA & B.A. English: Pass in 10+2 in any stream.`,
 • Outdoor Athletics Track, Volleyball, and Cricket grounds
 • College bus transport across the Coimbatore region`,
 
-  contact: `Official Phone: +91 (0) 4254 262626
-Email: ${COLLEGE_INFO.email}
-Admissions: ${COLLEGE_INFO.admissionsEmail}
+  contact: `Call Us: ${COLLEGE_INFO.phone} / ${COLLEGE_INFO.phoneAdmissions}
+Mail Us: ${COLLEGE_INFO.email}
+Opening Hours: ${COLLEGE_INFO.officeHours}
 Address: Ooty Main Road, Karamadai, Coimbatore – 641104, Tamil Nadu.`
 };
 
@@ -83,7 +83,7 @@ export const AIChatbotWidget: React.FC = () => {
     if (q.includes('contact') || q.includes('phone') || q.includes('number') || q.includes('email')) {
       return FAQ_RESPONSES.contact;
     }
-    return `Thank you for your question. For detailed admissions counseling regarding our 7 degree programmes at the Elite Campus, please reach out to our desk at +91 (0) 4254 262626 or submit the online enquiry on our Admissions page!`;
+    return `Thank you for your question. For detailed admissions counseling regarding our 7 degree programmes at the Elite Campus, please reach out to our desk at ${COLLEGE_INFO.phone} or submit the online enquiry on our Admissions page!`;
   };
 
   const handleSend = (textToSend?: string) => {

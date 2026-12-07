@@ -70,14 +70,14 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <strong className="block text-[#171717] mb-1 font-bold">
-                        Telephone &amp; Helpdesk:
+                        Call Us:
                       </strong>
-                      <span className="text-gray-600 block font-normal">
-                        Admissions Desk: {COLLEGE_INFO.phone}
-                      </span>
-                      <span className="text-gray-500 text-xs">
-                        Admissions Helpline: {COLLEGE_INFO.phoneAdmissions}
-                      </span>
+                      <a href={`tel:${COLLEGE_INFO.phone}`} className="text-gray-600 hover:text-[#CF0003] block font-normal">
+                        {COLLEGE_INFO.phone}
+                      </a>
+                      <a href={`tel:${COLLEGE_INFO.phoneAdmissions}`} className="text-gray-600 hover:text-[#CF0003] block font-normal mt-0.5">
+                        {COLLEGE_INFO.phoneAdmissions}
+                      </a>
                     </div>
                   </div>
 
@@ -87,13 +87,10 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <strong className="block text-[#171717] mb-1 font-bold">
-                        Official Email Addresses:
+                        Mail Us:
                       </strong>
                       <a href={`mailto:${COLLEGE_INFO.email}`} className="text-[#CF0003] hover:underline block font-medium">
                         {COLLEGE_INFO.email}
-                      </a>
-                      <a href={`mailto:${COLLEGE_INFO.admissionsEmail}`} className="text-gray-600 hover:underline block text-xs mt-0.5 font-normal">
-                        {COLLEGE_INFO.admissionsEmail}
                       </a>
                     </div>
                   </div>
@@ -104,7 +101,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <strong className="block text-[#171717] mb-1 font-bold">
-                        Office Hours:
+                        Opening Hours:
                       </strong>
                       <span className="text-gray-600 block font-normal">{COLLEGE_INFO.officeHours}</span>
                       <span className="text-xs text-gray-400">Sundays &amp; Public Holidays Closed</span>

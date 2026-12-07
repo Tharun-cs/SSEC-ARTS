@@ -54,7 +54,7 @@ export const AnnouncementBar: React.FC = () => {
             <span className="hidden sm:inline text-white/30">|</span>
             <span className="flex items-center gap-1 text-white/90">
               <Phone className="w-3.5 h-3.5 text-[#FFCB0B]" />
-              <span className="font-semibold">Helpdesk: +91 (0) 4254 262626</span>
+              <span className="font-semibold">Helpdesk: {COLLEGE_INFO.phone} / {COLLEGE_INFO.phoneAdmissions}</span>
             </span>
             <span className="text-white/30">|</span>
             <Link

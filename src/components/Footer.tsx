@@ -79,7 +79,7 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#FFCB0B] shrink-0" />
-                <span>{COLLEGE_INFO.phone}</span>
+                <span>{COLLEGE_INFO.phone} / {COLLEGE_INFO.phoneAdmissions}</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#FFCB0B] shrink-0" />

@@ -59,6 +59,20 @@ const ACHIEVEMENTS = [
   { id: 'ach-6', title: 'Global MoU Network' }
 ];
 
+const GROUP_OF_COMPANIES = [
+  'Tokyu Japan',
+  'Sree Sakthi Engineering Company',
+  'SSEC Foundry Equipment',
+  'Belloi Sakthi Engineering',
+  'Perfect Foundry Machinery',
+  'Sree Sakthi Equipments Company',
+  'Siva Sakthi Equipments',
+  'Sree Sakthi Engineering Components',
+  'Sree Sakthi Medical Centre',
+  'Bilichi Melt & Cast Alloys',
+  'Arun Hi-Tech Engineering'
+];
+
 // Milestones / Growth Journey matching reference specification
 const MILESTONES = [
   {
@@ -294,7 +308,7 @@ export default function AboutPage() {
           >
             <span className="w-8 sm:w-12 md:w-16 h-0.5 sm:h-1 bg-[#FFCB0B] rounded-full inline-block" />
             <span className="text-xs sm:text-sm md:text-base font-black uppercase tracking-wider text-[#CF0003]">
-              OUR STORY
+              ABOUT US
             </span>
             <span className="w-8 sm:w-12 md:w-16 h-0.5 sm:h-1 bg-[#FFCB0B] rounded-full inline-block" />
           </motion.div>
@@ -331,7 +345,7 @@ export default function AboutPage() {
               </div>
             </motion.div>
 
-            {/* RIGHT SIDE: Heading, Description & 6 Achievement Points */}
+            {/* RIGHT SIDE: Heading, Intro Paragraphs & 6 Achievement Points */}
             <motion.div
               initial={{ opacity: 0, x: 40 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -339,13 +353,9 @@ export default function AboutPage() {
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
               className="lg:col-span-6 flex flex-col justify-center text-left"
             >
-              {/* Heading: More than a College... Evolving Excellence Through Visionary Education */}
+              {/* Heading: About Sree Sakthi Elite Campus */}
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#171717] tracking-tight leading-tight mb-3">
-                <span className="text-[#171717]">More than a </span>
-                <span className="text-[#FFCB0B] font-serif italic">College...</span>
-                <span className="block text-xl sm:text-2xl lg:text-3xl text-[#172C4F] font-bold mt-1.5">
-                  Evolving Excellence Through <span className="text-[#CF0003]">Visionary Education</span>
-                </span>
+                About <span className="text-[#CF0003]">Sree Sakthi Elite Campus</span>
               </h2>
 
               {/* SSEC Red Accent Bar */}
@@ -353,10 +363,13 @@ export default function AboutPage() {
 
               {/* Description Paragraphs */}
               <p className="text-[#172C4F]/85 text-sm sm:text-[15px] leading-relaxed font-normal mb-4">
-                Founded in 2010 with an unyielding commitment to academic eminence, <strong>Sree Sakthi College of Arts and Science</strong> has evolved into a premier destination for progressive higher education, arts, commerce, and scientific innovation at Sellappampalayam, Punjai Puliampatti.
+                Sree Sakthi Elite Campus, functioning under the Sree Sakthi Charitable Trust, is committed to providing value-based, quality higher education and creating meaningful learning opportunities for students from diverse backgrounds.
               </p>
-              <p className="text-[#172C4F]/80 text-sm sm:text-[15px] leading-relaxed font-normal mb-7">
-                Our institution blends rigorous multidisciplinary knowledge with practical laboratory and commerce learning, empowering students to transform learning into impactful research advancements, creative achievements, and successful professional careers.
+              <p className="text-[#172C4F]/85 text-sm sm:text-[15px] leading-relaxed font-normal mb-4">
+                Guided by the vision and leadership of <strong>Shri. N. Dharmalingam</strong>, Chairman, and <strong>Dr. S. Karthikeyan</strong>, Correspondent, the institution strives to nurture knowledgeable, confident, and responsible individuals equipped to contribute positively to society.
+              </p>
+              <p className="text-[#172C4F]/80 text-sm sm:text-[15px] leading-relaxed font-normal mb-6">
+                With a strong commitment to educational excellence, Sree Sakthi Elite Campus aims to create an inspiring academic environment that encourages intellectual growth, creativity, innovation, and personal development.
               </p>
 
               {/* Six Achievement Points Arranged in Two Columns (2 cols × 3 rows) with Interactive Hover */}
@@ -383,6 +396,31 @@ export default function AboutPage() {
               </div>
             </motion.div>
           </div>
+
+          {/* Extended Institutional Overview */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="mt-10 sm:mt-12 bg-white rounded-2xl border border-amber-100/80 p-6 sm:p-8 lg:p-10 shadow-xs space-y-4 text-[#172C4F]/85 text-sm sm:text-[15px] leading-relaxed font-normal"
+          >
+            <p>
+              The institution focuses on delivering a comprehensive Arts and Science education through student-centred teaching, academic guidance, practical learning experiences, and skill development initiatives. Students are encouraged to explore their interests, strengthen their knowledge, develop critical-thinking abilities, and discover their individual potential across different fields of study.
+            </p>
+            <p>
+              Sree Sakthi Elite Campus aims to foster a vibrant academic culture supported by dedicated faculty members, effective teaching practices, modern learning resources, and technology-enabled education. Through academic activities, seminars, workshops, presentations, research-oriented initiatives, and collaborative learning opportunities, students are encouraged to develop independent thinking and confidence.
+            </p>
+            <p>
+              Beyond academics, the institution recognizes the importance of holistic student development. Sports, cultural programmes, clubs, associations, co-curricular activities, and community engagement initiatives provide opportunities for students to develop leadership, discipline, communication, teamwork, and interpersonal skills.
+            </p>
+            <p>
+              The institution also places importance on career readiness and employability. Through skill development programmes, aptitude training, communication enhancement, career guidance, interview preparation, and industry-oriented learning opportunities, students are encouraged to prepare themselves for higher education, employment, entrepreneurship, and future professional challenges.
+            </p>
+            <p>
+              At Sree Sakthi Elite Campus, education is viewed as a journey of continuous learning, personal transformation, and social responsibility. With the continued guidance of its management and the dedication of its academic community, the institution aspires to shape graduates who are academically competent, ethically grounded, innovative, and prepared to make a meaningful difference in the world.
+            </p>
+          </motion.div>
         </motion.div>
       </section>
 
@@ -487,7 +525,59 @@ export default function AboutPage() {
       </section>
 
       {/* ========================================================
-          5. CALL TO ACTION (Matching Home Page Palette & Atmosphere)
+          5. GROUP OF COMPANIES
+          ======================================================== */}
+      <section
+        className="py-14 sm:py-18 lg:py-22 bg-[#FFFDF8] border-t border-amber-100/70"
+        aria-label="Group of Companies"
+      >
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.55 }}
+            className="text-center mb-10 sm:mb-12"
+          >
+            <div className="inline-flex items-center justify-center gap-3 sm:gap-4 mb-2.5 sm:mb-3">
+              <span className="w-8 sm:w-12 md:w-16 h-0.5 sm:h-1 bg-[#FFCB0B] rounded-full inline-block" />
+              <span className="text-xs sm:text-sm font-black uppercase tracking-wider text-[#CF0003]">
+                OUR LEGACY
+              </span>
+              <span className="w-8 sm:w-12 md:w-16 h-0.5 sm:h-1 bg-[#FFCB0B] rounded-full inline-block" />
+            </div>
+
+            <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black uppercase text-[#171717] tracking-tight leading-tight">
+              Group of <span className="text-[#CF0003]">Companies</span>
+            </h2>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-40px' }}
+            transition={{ duration: 0.55, delay: 0.1 }}
+            className="bg-white rounded-xl sm:rounded-2xl border border-gray-200 shadow-sm overflow-hidden divide-y divide-gray-200"
+          >
+            {GROUP_OF_COMPANIES.map((company, index) => (
+              <div
+                key={company}
+                className="flex items-center gap-4 px-5 sm:px-6 py-3.5 sm:py-4 hover:bg-[#FFF9F0] transition-colors"
+              >
+                <span className="inline-flex items-center justify-center min-w-[28px] h-7 px-2 rounded-full bg-[#CF0003] text-white text-xs font-bold shrink-0">
+                  {index + 1}
+                </span>
+                <span className="text-sm sm:text-base font-medium text-[#171717]">
+                  {company}
+                </span>
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ========================================================
+          6. CALL TO ACTION (Matching Home Page Palette & Atmosphere)
           ======================================================== */}
       <section
         className="bg-gradient-to-r from-[#8C0002] via-[#CF0003] to-[#CF0003] text-white py-14 sm:py-16 md:py-20 relative overflow-hidden select-none"
